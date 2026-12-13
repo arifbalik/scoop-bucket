@@ -1,0 +1,24 @@
+{
+    "version": "0.1.0",
+    "description": "Zephyr devicetree explorer, checks and language server",
+    "homepage": "https://github.com/arifbalik/dtective",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/arifbalik/dtective/releases/download/v0.1.0/dtective-x86_64-windows.exe#/dtective.exe",
+            "hash": "8fe928befdf9e429341dfe61c948f7702c38ea876595abc9b1b1d951226a156e"
+        }
+    },
+    "bin": "dtective.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/arifbalik/dtective/releases/download/v$version/dtective-x86_64-windows.exe#/dtective.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
