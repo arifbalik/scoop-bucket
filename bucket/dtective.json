@@ -1,12 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arifbalik/dtective/releases/download/v0.2.0/dtective-x86_64-windows.zip",
+            "url": "https://github.com/arifbalik/dtective/releases/download/v0.2.2/dtective-x86_64-windows.zip",
             "bin": [
                 "dtective.exe"
             ],
-            "hash": "8121cebf6d4231e5e5cfa2788e6fdfc0f4bbfe39e6df91e20eb62d7224006844"
+            "hash": "d8715ea813b896f884b38933b46b911aff0785d76bb1c98272c2df26d3c62ba1"
         }
     },
     "homepage": "https://github.com/arifbalik/dtective",
